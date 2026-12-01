@@ -53,14 +53,14 @@
     "href": "notebooks/stock-predictor/06_improvements.html",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nExpand the baseline model from 20 hardcoded stocks to the full S&P 500 universe, extending the history back to 2010. This increases training observations from ~1,500 to 85,000+, significantly improving model reliability.\n\n\n\n\nUniverse: 20 stocks → ~500 S&P 500 constituents\nHistory: 2018–2024 → 2010–2024\nTop picks in backtest: 5 → 10\n\n\n\n\n\nImports & Setup\nPull S&P 500 Tickers\nDownload Price Data\nFeature Engineering\nModeling\nBacktesting\nCompare Results to Baseline"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nExpand the baseline model from 20 hardcoded stocks to the full S&P 500 universe, extending the history back to 2010. This increases training observations from ~1,500 to 85,000+, significantly improving model reliability.\n\n\n\n\nUniverse: 20 stocks → ~500 S&P 500 constituents\nHistory: 2018–2024 → 2010–2024\nTop picks in backtest: 5 → 10\n\n\n\n\n\nImports & Setup\nPull S&P 500 Tickers\nDownload Price Data\nFeature Engineering\nModeling\nBacktesting\nCompare Results to Baseline"
   },
   {
     "objectID": "notebooks/stock-predictor/06_improvements.html#notebook-6-improvements-expanded-sp-500-universe",
     "href": "notebooks/stock-predictor/06_improvements.html#notebook-6-improvements-expanded-sp-500-universe",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nExpand the baseline model from 20 hardcoded stocks to the full S&P 500 universe, extending the history back to 2010. This increases training observations from ~1,500 to 85,000+, significantly improving model reliability.\n\n\n\n\nUniverse: 20 stocks → ~500 S&P 500 constituents\nHistory: 2018–2024 → 2010–2024\nTop picks in backtest: 5 → 10\n\n\n\n\n\nImports & Setup\nPull S&P 500 Tickers\nDownload Price Data\nFeature Engineering\nModeling\nBacktesting\nCompare Results to Baseline"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nExpand the baseline model from 20 hardcoded stocks to the full S&P 500 universe, extending the history back to 2010. This increases training observations from ~1,500 to 85,000+, significantly improving model reliability.\n\n\n\n\nUniverse: 20 stocks → ~500 S&P 500 constituents\nHistory: 2018–2024 → 2010–2024\nTop picks in backtest: 5 → 10\n\n\n\n\n\nImports & Setup\nPull S&P 500 Tickers\nDownload Price Data\nFeature Engineering\nModeling\nBacktesting\nCompare Results to Baseline"
   },
   {
     "objectID": "notebooks/stock-predictor/06_improvements.html#imports-setup",
@@ -116,14 +116,14 @@
     "href": "notebooks/stock-predictor/04_backtesting.html",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nSimulate how a trading strategy based on our model’s predictions would have performed historically. We compare our strategy’s returns against simply holding SPY (the S&P 500 ETF) as a benchmark.\n\n\n\n\nImports & Setup\nLoad Data\nBuild Strategy\nCalculate Returns\nPerformance Metrics\nVisualize Results"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nSimulate how a trading strategy based on our model’s predictions would have performed historically. We compare our strategy’s returns against simply holding SPY (the S&P 500 ETF) as a benchmark.\n\n\n\n\nImports & Setup\nLoad Data\nBuild Strategy\nCalculate Returns\nPerformance Metrics\nVisualize Results"
   },
   {
     "objectID": "notebooks/stock-predictor/04_backtesting.html#notebook-4-backtesting",
     "href": "notebooks/stock-predictor/04_backtesting.html#notebook-4-backtesting",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nSimulate how a trading strategy based on our model’s predictions would have performed historically. We compare our strategy’s returns against simply holding SPY (the S&P 500 ETF) as a benchmark.\n\n\n\n\nImports & Setup\nLoad Data\nBuild Strategy\nCalculate Returns\nPerformance Metrics\nVisualize Results"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nSimulate how a trading strategy based on our model’s predictions would have performed historically. We compare our strategy’s returns against simply holding SPY (the S&P 500 ETF) as a benchmark.\n\n\n\n\nImports & Setup\nLoad Data\nBuild Strategy\nCalculate Returns\nPerformance Metrics\nVisualize Results"
   },
   {
     "objectID": "notebooks/stock-predictor/04_backtesting.html#imports-setup",
@@ -172,14 +172,14 @@
     "href": "notebooks/stock-predictor/03_modeling.html",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nTrain and evaluate multiple classification models to predict whether a stock will outperform SPY the following month. We compare Logistic Regression, Ridge Classifier, and XGBoost, evaluating each on accuracy, AUC-ROC, and feature importance.\n\n\n\n\nImports & Setup\nLoad Feature Data\nPrepare Model Inputs\nTrain/Test Split\nLogistic Regression\nRidge Classifier\nXGBoost\nModel Comparison\nFeature Importance"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nTrain and evaluate multiple classification models to predict whether a stock will outperform SPY the following month. We compare Logistic Regression, Ridge Classifier, and XGBoost, evaluating each on accuracy, AUC-ROC, and feature importance.\n\n\n\n\nImports & Setup\nLoad Feature Data\nPrepare Model Inputs\nTrain/Test Split\nLogistic Regression\nRidge Classifier\nXGBoost\nModel Comparison\nFeature Importance"
   },
   {
     "objectID": "notebooks/stock-predictor/03_modeling.html#notebook-3-modeling",
     "href": "notebooks/stock-predictor/03_modeling.html#notebook-3-modeling",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Your Name\nDate: April 2026\n\n\n\nTrain and evaluate multiple classification models to predict whether a stock will outperform SPY the following month. We compare Logistic Regression, Ridge Classifier, and XGBoost, evaluating each on accuracy, AUC-ROC, and feature importance.\n\n\n\n\nImports & Setup\nLoad Feature Data\nPrepare Model Inputs\nTrain/Test Split\nLogistic Regression\nRidge Classifier\nXGBoost\nModel Comparison\nFeature Importance"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor\nDate: April 2026\n\n\n\nTrain and evaluate multiple classification models to predict whether a stock will outperform SPY the following month. We compare Logistic Regression, Ridge Classifier, and XGBoost, evaluating each on accuracy, AUC-ROC, and feature importance.\n\n\n\n\nImports & Setup\nLoad Feature Data\nPrepare Model Inputs\nTrain/Test Split\nLogistic Regression\nRidge Classifier\nXGBoost\nModel Comparison\nFeature Importance"
   },
   {
     "objectID": "notebooks/stock-predictor/03_modeling.html#imports-setup",
@@ -326,14 +326,14 @@
     "href": "projects/dating-app.html",
     "title": "Dating App Analysis",
     "section": "",
-    "text": "Tools: Tableau, Exploratory Data Analysis, Data Visualization\nAnalyzed user behavior and preferences across three dating app datasets: OkCupid, Lovoo, and Kaggle.\nAs part of a collaborative project, explored relationships between user demographics, dating preferences, lifestyle characteristics, and engagement metrics using data visualization and regression analysis.\n\n\nView Full Project Presentation"
+    "text": "Tools: Tableau, Exploratory Data Analysis, Data Visualization\nAnalyzed user behavior and preferences across three dating app datasets: OkCupid, Lovoo, and Kaggle.\nAs part of a collaborative project, explored relationships between user demographics, dating preferences, lifestyle characteristics, and engagement metrics using data visualization and regression analysis.\n\n\nView Project Presentation"
   },
   {
     "objectID": "projects/dating-app.html#dating-app-user-behavior-analysis",
     "href": "projects/dating-app.html#dating-app-user-behavior-analysis",
     "title": "Dating App Analysis",
     "section": "",
-    "text": "Tools: Tableau, Exploratory Data Analysis, Data Visualization\nAnalyzed user behavior and preferences across three dating app datasets: OkCupid, Lovoo, and Kaggle.\nAs part of a collaborative project, explored relationships between user demographics, dating preferences, lifestyle characteristics, and engagement metrics using data visualization and regression analysis.\n\n\nView Full Project Presentation"
+    "text": "Tools: Tableau, Exploratory Data Analysis, Data Visualization\nAnalyzed user behavior and preferences across three dating app datasets: OkCupid, Lovoo, and Kaggle.\nAs part of a collaborative project, explored relationships between user demographics, dating preferences, lifestyle characteristics, and engagement metrics using data visualization and regression analysis.\n\n\nView Project Presentation"
   },
   {
     "objectID": "projects/stock-predictor.html",
@@ -431,14 +431,14 @@
     "href": "notebooks/stock-predictor/01_data_collection.html",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapooryes Date: April 2026\n\n\n\nPull and store historical price data for a universe of 20 stocks across 4 sectors using the yfinance library. This data will feed into feature engineering in the next notebook.\n\n\n\n\nImports & setup\nDefine stock universe & parameters\nPull historical price data\nSanity checks & visualization\nSave to disk"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor Date: April 2026\n\n\n\nPull and store historical price data for a universe of 20 stocks across 4 sectors using the yfinance library. This data will feed into feature engineering in the next notebook.\n\n\n\n\nImports & setup\nDefine stock universe & parameters\nPull historical price data\nSanity checks & visualization\nSave to disk"
   },
   {
     "objectID": "notebooks/stock-predictor/01_data_collection.html#notebook-1-data-collection",
     "href": "notebooks/stock-predictor/01_data_collection.html#notebook-1-data-collection",
     "title": "Stock Return Predictor",
     "section": "",
-    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapooryes Date: April 2026\n\n\n\nPull and store historical price data for a universe of 20 stocks across 4 sectors using the yfinance library. This data will feed into feature engineering in the next notebook.\n\n\n\n\nImports & setup\nDefine stock universe & parameters\nPull historical price data\nSanity checks & visualization\nSave to disk"
+    "text": "Project: Predicting whether a stock will outperform the S&P 500 over the next month\nAuthor: Romir Kapoor Date: April 2026\n\n\n\nPull and store historical price data for a universe of 20 stocks across 4 sectors using the yfinance library. This data will feed into feature engineering in the next notebook.\n\n\n\n\nImports & setup\nDefine stock universe & parameters\nPull historical price data\nSanity checks & visualization\nSave to disk"
   },
   {
     "objectID": "notebooks/stock-predictor/01_data_collection.html#imports-and-setup",
