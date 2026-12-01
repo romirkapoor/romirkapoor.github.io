@@ -16,6 +16,10 @@ page-layout: article
 
 ::: {.home-hero}
 
+::: {.home-hero-layout}
+
+::: {.home-hero-text}
+
 <div class="home-accent"></div>
 
 <p class="home-eyebrow">UCLA · MATHEMATICS/ECONOMICS · STATISTICS & DATA SCIENCE</p>
@@ -32,6 +36,16 @@ Through my experience in consulting, data analytics, and student leadership, I e
 
 :::
 
+::: {.home-hero-photo}
+
+![](images/headshot.jpeg){.profile-photo}
+
+:::
+
+:::
+
+:::
+
 ---
 
 ## Areas of Focus
@@ -39,31 +53,36 @@ Through my experience in consulting, data analytics, and student leadership, I e
 ::: {.columns}
 
 ::: {.column width="33%"}
+
 <span class="focus-number">01 / ANALYTICS</span>
 
 ### Data Analytics
 
 Statistical modeling, predictive analytics, and data visualization using R, Python, and SQL.
+
 :::
 
 ::: {.column width="33%"}
+
 <span class="focus-number">02 / STRATEGY</span>
 
 ### Consulting
 
 Applying quantitative analysis and strategic thinking to business and operational challenges.
+
 :::
 
 ::: {.column width="33%"}
+
 <span class="focus-number">03 / LEADERSHIP</span>
 
 ### Leadership
 
 Leading collaborative teams and managing projects through Bruin Catalyst Consulting at UCLA.
-:::
 
 :::
 
+:::
 
 ---
 
@@ -71,4 +90,4 @@ Leading collaborative teams and managing projects through Bruin Catalyst Consult
 
 I'm always open to connecting about opportunities in consulting, data analytics, and related fields.
 
-[Email Me](mailto:romirtx@gmail.com){.btn .btn-primary} 
+[Email Me](mailto:romirtx@gmail.com){.btn .btn-primary} [LinkedIn](https://www.linkedin.com/in/romir-kapoor){.btn .btn-outline-primary}

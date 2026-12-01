@@ -393,3 +393,57 @@ main.content a:not(.btn):hover {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* HOMEPAGE PHOTO LAYOUT */
+
+.home-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 3rem;
+  align-items: center;
+}
+
+.home-hero-text {
+  min-width: 0;
+}
+
+.home-hero-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-hero-photo p {
+  margin: 0;
+}
+
+.home-hero-photo img.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 325px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 12px;
+  border: 1px solid #e5e3df;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+  .home-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .home-hero-photo {
+    justify-content: flex-start;
+  }
+
+  .home-hero-photo img.profile-photo {
+    max-width: 220px;
+    height: 275px;
+  }
+}
