@@ -56,9 +56,9 @@ Currently exploring an expanded modeling approach using a larger S&P 500 stock u
 
 Explore the Python notebooks used to develop this project:
 
-- [Data Collection](notebooks/stock-predictor/01_data_collection.ipynb)
-- [Feature Engineering](notebooks/stock-predictor/02_feature_engineering.ipynb)
-- [Machine Learning Models](notebooks/stock-predictor/03_modeling.ipynb)
-- [Backtesting](notebooks/stock-predictor/04_backtesting.ipynb)
-- [Options Pricing](notebooks/stock-predictor/05_options_pricing.ipynb)
+- [Data Collection](../notebooks/stock-predictor/01_data_collection.ipynb)
+- [Feature Engineering](../notebooks/stock-predictor/02_feature_engineering.ipynb)
+- [Machine Learning Models](../notebooks/stock-predictor/03_modeling.ipynb)
+- [Backtesting](../notebooks/stock-predictor/04_backtesting.ipynb)
+- [Options Pricing](../notebooks/stock-predictor/05_options_pricing.ipynb)
 

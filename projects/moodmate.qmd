@@ -34,5 +34,5 @@ This project strengthened our experience with natural language processing, text 
 
 ### View the Code
 
-- [MoodMate: NLP & Model Comparison](notebooks/moodmate/MoodMate.ipynb)
-- [Random Forest Experiments](notebooks/moodmate/randomForest.ipynb)
+- [MoodMate: NLP & Model Comparison](../notebooks/moodmate/MoodMate.ipynb)
+- [Random Forest Experiments](../notebooks/moodmate/randomForest.ipynb)
